@@ -40,6 +40,24 @@ a{color:#DCC6A0}a:hover{color:#F3EBDD}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none !important;transition:none !important}}
 @media (max-width:860px){.nav{display:none !important}}
 
+/* desktop em tela estreita: reorganiza grades e centraliza textos */
+@container (max-width: 767px){
+header a.pill{display:none!important}
+section h2,section h3,section p{text-align:center!important}
+section[id^="duvidas"] .q p,form p,form label{text-align:left!important}
+section div[style*="flex-wrap: wrap"]{justify-content:center!important}
+section[id^="areas"] a{text-align:center!important}
+section[id^="como-funciona"] svg[preserveAspectRatio="none"]{display:none!important}
+section div[style*="grid-template-columns"]{grid-template-columns:minmax(0,1fr)!important;gap:40px!important}
+section[id^="diferenciais"] div.rv{text-align:center!important}
+section[id^="diferenciais"] div.rv[style*="min-height: 480px"]{min-height:300px!important;max-width:none!important}
+section[id^="para-quem"] li{flex-direction:column!important;text-align:center!important;gap:12px!important}
+section[id^="para-quem"] .rv{text-align:center!important}
+footer div[style*="display: flex"]{flex-direction:column!important;align-items:center!important;text-align:center!important;gap:14px!important}
+form{box-sizing:border-box!important;width:calc(100% - 32px)!important;padding:30px 22px!important}
+div[style*="inset: 24px -24px -24px 24px"]{display:none!important}
+}
+
     
 body{margin:0;background:#121110}
 a{color:#DCC6A0}a:hover{color:#F3EBDD}
@@ -61,6 +79,18 @@ a{color:#DCC6A0}a:hover{color:#F3EBDD}
 .fld{transition:border-color .3s}.fld:focus{outline:none;border-color:#DCC6A0 !important}
 @supports (animation-timeline: view()){.rv{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 70%}.path{stroke-dasharray:1600;animation:dash linear both;animation-timeline:view();animation-range:entry 10% cover 50%}.bandv{animation:band linear both;animation-timeline:view();animation-range:entry 0% cover 35%}.par{animation:par linear both;animation-timeline:view();animation-range:exit 0% exit 100%}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none !important;transition:none !important}}
+
+/* celular: textos centralizados e ícones acima do texto */
+.mc section h2,.mc section h3,.mc section p{text-align:center!important}
+.mc section[id^="duvidas"] .q p,.mc form p,.mc form label{text-align:left!important}
+.mc section div[style*="flex-wrap: wrap"]{justify-content:center!important}
+.mc section[id^="areas"] a{text-align:center!important}
+.mc section[id^="diferenciais"] div.rv[style*="display: flex"]{flex-direction:column!important;align-items:center!important;text-align:center!important;gap:14px!important}
+.mc section[id^="como-funciona"] li[aria-hidden]{display:none!important}
+.mc section[id^="como-funciona"] li.rv{flex-direction:column!important;align-items:center!important;text-align:center!important;gap:10px!important}
+.mc section[id^="para-quem"] li{flex-direction:column!important;text-align:center!important;gap:12px!important}
+.mc footer{text-align:center!important}
+.mc footer img{margin-left:auto!important;margin-right:auto!important}
 
     </style>
     </head>
@@ -288,7 +318,7 @@ a{color:#DCC6A0}a:hover{color:#F3EBDD}
 </div>
 </div>
     <div class="v-m" id="root-m">
-<div style="width: 100%; font-family: Jost, system-ui, sans-serif; font-weight: 300; color: #EDE6DA; background: #121110; -webkit-font-smoothing: antialiased">
+<div class="mc" style="width: 100%; font-family: Jost, system-ui, sans-serif; font-weight: 300; color: #EDE6DA; background: #121110; -webkit-font-smoothing: antialiased">
 
 <header style="position: sticky; top: 0; z-index: 30; background: rgba(18,17,16,0.82); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-bottom: 1px solid rgba(220,198,160,0.14); padding: 10px 18px; display: flex; align-items: center; justify-content: space-between">
 <a href="#inicio-m" style="display: block"><img src="/assets/img/logo.png" alt="Aline Melo Advocacia e Consultoria" style="height: 44px; width: auto; display: block"></a>
