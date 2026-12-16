@@ -8,7 +8,7 @@ window.LP_CONFIG = {
   // WhatsApp da Dra. Aline, só números, com DDI 55 + DDD. Ex.: "5551999999999"
   // Enquanto estiver vazio, os botões de WhatsApp levam ao formulário e o /redirect
   // avisa que a equipe vai chamar no WhatsApp informado.
-  whatsappNumber: "",
+  whatsappNumber: "5551998096997",
   whatsappMessage: "Olá! Vim pelo site e gostaria de receber orientação jurídica.",
   whatsappMessageTrabalhista: "Olá! Vim pela página trabalhista e gostaria de orientação sobre meus direitos.",
 
