@@ -10,6 +10,7 @@ window.LP_CONFIG = {
   // avisa que a equipe vai chamar no WhatsApp informado.
   whatsappNumber: "",
   whatsappMessage: "Olá! Vim pelo site e gostaria de receber orientação jurídica.",
+  whatsappMessageTrabalhista: "Olá! Vim pela página trabalhista e gostaria de orientação sobre meus direitos.",
 
   // Tempo de espera no /redirect antes de abrir o WhatsApp (ms)
   redirectDelayMs: 3000,

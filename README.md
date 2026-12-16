@@ -6,7 +6,8 @@ Site estático publicado no Vercel (push na `main` = deploy).
 |---|---|---|
 | Home (Trabalho + Família) | `index.html` | `aline-melo` |
 | LP Trabalhista | `trabalhista.html` → `/trabalhista` | `aline-melo-trabalhista` |
-| Redirect pós-formulário | `redirect.html` → `/redirect` | — |
+| Redirect da home | `redirect.html` → `/redirect` | — |
+| Redirect da LP Trabalhista | `trabalhista/redirect.html` → `/trabalhista/redirect` | — |
 | Painel de leads (login Admin) | `dashboard.html` → `/dashboard` | lê os sites acima |
 
 - Configuração (WhatsApp, Supabase): `assets/js/config.js`. Com `whatsappNumber` vazio, os botões de WhatsApp levam ao formulário e o `/redirect` só confirma o recebimento.

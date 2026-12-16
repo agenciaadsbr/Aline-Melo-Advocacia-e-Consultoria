@@ -68,7 +68,7 @@
       try { sessionStorage.setItem('lp_lead', JSON.stringify({ nome: nome.split(' ')[0] })); } catch (e) {}
       post('lp_leads', lead)
         .catch((e) => console.error('lead', e))
-        .finally(() => { location.href = '/redirect' + location.search; });
+        .finally(() => { location.href = (window.LP_REDIRECT || '/redirect') + location.search; });
     }
   };
 
