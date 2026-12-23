@@ -6,7 +6,7 @@
  */
 window.LP_CONFIG = {
   // WhatsApp da Dra. Aline, só números, com DDI 55 + DDD. Ex.: "5551999999999"
-  // Enquanto estiver vazio, os botões de WhatsApp levam ao formulário e o /redirect
+  // Os botões de WhatsApp levam ao /redirect, que abre este número. Se estiver vazio, o /redirect
   // avisa que a equipe vai chamar no WhatsApp informado.
   whatsappNumber: "5551998096997",
   whatsappMessage: "Olá! Vim pelo site e gostaria de receber orientação jurídica.",

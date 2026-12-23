@@ -39,15 +39,11 @@
   // 1 visita por carregamento
   post('lp_visits', { site: L.site, referrer: document.referrer || null, path: location.pathname + location.search }).catch(() => {});
 
-  // Links de WhatsApp: número configurado, ou levam ao formulário enquanto não houver número
-  const num = String(CFG.whatsappNumber || '').replace(/\D/g, '');
-  const waUrl = num.length >= 12 ? 'https://wa.me/' + num + '?text=' + encodeURIComponent(CFG.whatsappMessage || '') : null;
-  document.querySelectorAll('a[href^="https://wa.me/"]').forEach((a) => {
-    if (waUrl) { a.href = waUrl; a.target = '_blank'; a.rel = 'noopener'; }
-    else {
-      const mobile = !!a.closest('.v-m');
-      a.href = mobile ? '#contato-m' : '#contato';
-    }
+  // Botões de WhatsApp: passam pelo /redirect (página de conversão), mantendo UTMs e gclid
+  document.querySelectorAll('a[href$="/redirect"]').forEach((a) => {
+    a.href += location.search;
+    a.target = '_blank';
+    a.rel = 'noopener';
   });
 
   // Envio do formulário: grava o lead e segue para /redirect (mantendo UTMs)

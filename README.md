@@ -10,6 +10,6 @@ Site estático publicado no Vercel (push na `main` = deploy).
 | Redirect da LP Trabalhista | `trabalhista/redirect.html` → `/trabalhista/redirect` | — |
 | Painel de leads (login Admin) | `dashboard.html` → `/dashboard` | lê os sites acima |
 
-- Configuração (WhatsApp, Supabase): `assets/js/config.js`. Com `whatsappNumber` vazio, os botões de WhatsApp levam ao formulário e o `/redirect` só confirma o recebimento.
+- Configuração (WhatsApp, Supabase): `assets/js/config.js`. Os botões de WhatsApp levam ao `/redirect`, que abre o WhatsApp; com `whatsappNumber` vazio ele só confirma o recebimento.
 - Visitas e leads: Supabase "ADS BR CLIENTES" (`lp_visits` / `lp_leads`). A chave anon só insere; a leitura exige login (RLS + `lp_acessos`).
 - O layout vem do canvas de design no Claude; `assets/js/dc-lite.js` preenche os textos e estados (abas, dúvidas, formulário).
